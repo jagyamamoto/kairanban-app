@@ -69,7 +69,7 @@ const mark = (k, v = true) => { state[k] = v; if (!DRY) writeFileSync(STATE, JSO
 const core = (() => { vm.runInThisContext(readFileSync("docs/assets/wizard-core.js", "utf8")); return globalThis.KairanbanWizardCore; })();
 
 // ───────── 開始 ─────────
-say(`\n${c.b}Jag's Kairanban-app  セットアップ（ターミナル版）${c.n}${DRY ? `  ${c.y}[お試し: 何も変更しません]${c.n}` : ""}`);
+say(`\n${c.b}Jag Kairanban-app  セットアップ（ターミナル版）${c.n}${DRY ? `  ${c.y}[お試し: 何も変更しません]${c.n}` : ""}`);
 say(`  ${c.d}${WIN ? "Windows" : "Mac"} / Node ${process.version} / フォルダ ${ROOT}${c.n}`);
 const nodeMajor = parseInt(process.versions.node, 10);
 if (nodeMajor < 20) die(`Node.js が古いです(${process.version})。https://nodejs.org/ja から「推奨版」を入れ直してください。`);

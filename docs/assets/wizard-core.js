@@ -261,7 +261,7 @@
   function genAiCode(S, guess) {
     var os = (S.os || guess) === "win" ? "Windows" : "Mac";
     return [
-      "私の町内会用に、Jag's Kairanban-app（https://github.com/jagyamamoto/kairanban-app）を立ち上げてください。",
+      "私の町内会用に、Jag Kairanban-app（https://github.com/jagyamamoto/kairanban-app）を立ち上げてください。",
       "",
       "私はプログラミングが分かりません。専門用語を使わず、質問は必ず Yes/No か A/B/C の選択肢にしてください。",
       "私に何かさせるときは、1回に1つの動作だけ、押す場所まで書いてください。私のパソコンは " + os + " です。",
@@ -309,7 +309,7 @@
   function genAiChat(S, guess) {
     var os = (S.os || guess) === "win" ? "Windows（コマンドプロンプト）" : "Mac（ターミナル）";
     return [
-      "町内会のアプリ Jag's Kairanban-app（https://github.com/jagyamamoto/kairanban-app）を、",
+      "町内会のアプリ Jag Kairanban-app（https://github.com/jagyamamoto/kairanban-app）を、",
       "手順書（docs/セットアップ手順.md）のとおり自分で立ち上げています。私はプログラミングが分かりません。",
       "専門用語を使わず、次に私が打つことを1つだけ教えてください。私のパソコンは " + os + " です。",
       "",

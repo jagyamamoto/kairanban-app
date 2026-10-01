@@ -1,4 +1,4 @@
-/* Jag's Kairanban-app 紹介サイト 共通スタイル
+/* Jag Kairanban-app 紹介サイト 共通スタイル
    実際のアプリの配色(緑 #0a7a3d)を引き継ぎつつ、回覧板らしい紙と朱印のモチーフを添える。 */
 
 :root {
@@ -120,8 +120,8 @@ a { color: var(--pine-deep); }
   font-size: 17px;
 }
 /* ⚠ ブランド名はハイフンの位置で折り返させない。
-   既定のままだと「Jag's Kairanban-」「app」に割れて、名前として読めなくなる。
-   折り返すなら「Jag's」の後ろだけ。 */
+   既定のままだと「Jag Kairanban-」「app」に割れて、名前として読めなくなる。
+   折り返すなら「Jag」の後ろだけ。 */
 .brand-name { display: inline; }
 .brand-name .nb { white-space: nowrap; }
 
@@ -229,4 +229,13 @@ h1, h2, h3 { line-height: 1.4; text-wrap: balance; margin: 0; }
   flex-wrap: wrap;
   margin-bottom: 14px;
   font-weight: 700;
+}
+
+/* 代表の写真（報道関係の方へ・Press） */
+.profile-photo {
+  display: block;
+  width: 160px;
+  height: auto;
+  border-radius: 12px;
+  margin: 4px 0 14px;
 }
