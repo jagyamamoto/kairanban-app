@@ -37,7 +37,7 @@ digital tools to run their own community.
 
 ## How it was built
 
-Directed in Japanese by a non-programmer — an active neighborhood-association officer who
+Directed in Japanese by a non-programmer — a former neighborhood-association officer who
 had not written code since BASIC in junior high — using a generative AI coding agent
 (Claude Code). Public beta in about two weeks; updated daily since. Developed as a working
 proposal to his own association in Koto ward, Tokyo, and released for any association to

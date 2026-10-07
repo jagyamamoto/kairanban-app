@@ -632,16 +632,17 @@
           <span class="note">— Resend など(使う場合のみ・無料枠あり)</span>
         </div>
         <div class="cost-row">
-          <span class="amount">実費</span>
-          <span class="label">生成AIコーディングツール</span>
-          <span class="note">— 導入・改変の担当者には事実上必須(下記参照)</span>
+          <span class="amount">¥0</span>
+          <span class="label">AIの契約</span>
+          <span class="note">— 標準の立ち上げと運営には要りません(下記参照)</span>
         </div>
       </div>
       <p style="font-size: 14px; color: var(--muted); max-width: 62ch; margin: 16px auto 0;">
-        ⚠ このアプリはAIコーディングで開発されており、セットアップや自分の地域向けの書き換えも、
-        担当者が生成AIコーディングツール(Claude Code など)に指示して進める前提です。
-        すでに有償プランをお使いなら追加費用はかかりませんが、
-        <strong>無料枠だけでは作業を完走できないことがあります</strong>のでご注意ください。
+        標準の立ち上げと日々の運営に、AIの有料の契約は要りません。
+        パソコンに無料の道具(Node.js。Windowsは git も)を入れ、セットアップのファイルを実行して公開します。
+        アプリを置く場所として、Cloudflareの無料のアカウントが要ります。
+        自分の町会に合わせてプログラムを作り替える場合は、AIコーディングの道具を使う前提で、その費用は別にかかります。
+        詳しくは「<a href="ai-required.html">AIの契約は要る？</a>」をご覧ください。
       </p>
     </div>
   </section>
@@ -937,12 +938,13 @@
       </div>
       <div class="step-list">
         <div class="step"><div class="step-num"></div><div><h3>Cloudflareの無料アカウントを作る</h3><p>クレジットカードの登録は不要です。</p></div></div>
-        <div class="step"><div class="step-num"></div><div><h3>このリポジトリをそのまま使う</h3><p>プログラムを書く必要はありません。</p></div></div>
-        <div class="step"><div class="step-num"></div><div><h3>町会名・会館の場所を1ファイルに書く</h3><p><code>src/shared/org.ts</code> を書き換えるだけ。</p></div></div>
-        <div class="step"><div class="step-num"></div><div><h3>コマンドを1つ実行して公開</h3><p>1〜2時間ほどで、あなたの町会のURLができます。</p></div></div>
+        <div class="step"><div class="step-num"></div><div><h3>パソコンに無料の道具を入れ、アプリを持ってくる</h3><p>Node.js 20 以上(Windowsは git も)を入れ、GitHubの「Download ZIP」で持ってきて展開します。</p></div></div>
+        <div class="step"><div class="step-num"></div><div><h3>セットアップ ウィザードで質問に答える</h3><p>町会名・会館の場所などを入れて「設定を保存」を押します。AIの契約もプログラムを書くことも要りません。</p></div></div>
+        <div class="step"><div class="step-num"></div><div><h3>セットアップのファイルをダブルクリックして公開</h3><p>展開したフォルダの <code>セットアップ.command</code>(Mac)/<code>セットアップ.bat</code>(Windows)を開き、質問に答えると公開まで進みます。</p></div></div>
       </div>
       <div class="btn-row" style="margin-top: 28px;">
-        <a class="btn btn-primary" href="https://github.com/jagyamamoto/kairanban-app/blob/main/docs/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E6%89%8B%E9%A0%86.md">セットアップ手順を見る →</a>
+        <a class="btn btn-primary" href="setup-wizard.html">セットアップ ウィザードを開く →</a>
+        <a class="btn btn-ghost" href="https://github.com/jagyamamoto/kairanban-app/blob/main/docs/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E6%89%8B%E9%A0%86.md">手で進める手順を見る →</a>
       </div>
     </div>
   </section>
@@ -1060,7 +1062,7 @@
     <div class="wrap-narrow" style="text-align: center;">
       <span class="eyebrow hanko">もうひとつの話</span>
       <h2 style="font-size: clamp(22px, 3vw, 28px); font-weight: 800; margin: 16px 0 14px;">
-        これは、現役の町会役員でもある Jag Project, LLC 代表が、<br>AIに指示して作ったアプリです。
+        これは、町会の役員を務めていた Jag Project, LLC 代表が、<br>AIに指示して作ったアプリです。
       </h2>
       <p style="color: var(--ink-soft); max-width: 52ch; margin: 0 auto 24px;">
         開発統括・プロデュースは手がけてきたものの、コーディングは長年ブランクがある代表が、
