@@ -7,6 +7,10 @@
 //   Node からは vm.runInThisContext で読み込んで globalThis.KairanbanWizardCore を使う。
 (function (root) {
   "use strict";
+  // ⚠ 版。org.ts / wrangler.jsonc の項目を変えたら必ず上げる(日付＋連番)。
+  //   この頭脳は jagutilities.jagproject.com/kairanban(登録制の手引き)へ**写して**使われる。
+  //   写した側はこの値と commit ハッシュを控え、上がったら写し直す(2026-10-08 の取り決め)。
+  var CORE_VERSION = "2026-10-08.1";
   function q(s) { return (s == null ? "" : String(s)); }
   function esc(s) { return q(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"'); }
 
@@ -327,7 +331,7 @@
   }
 
 
-  root.KairanbanWizardCore = { ROLE_KEYS: ROLE_KEYS, genOrg: genOrg, genWrangler: genWrangler, genSteps: genSteps,
+  root.KairanbanWizardCore = { CORE_VERSION: CORE_VERSION, ROLE_KEYS: ROLE_KEYS, genOrg: genOrg, genWrangler: genWrangler, genSteps: genSteps,
     genAiCode: genAiCode, genAiChat: genAiChat, parseD1: parseD1, parseVapidPublic: parseVapidPublic,
     parseVapidPrivate: parseVapidPrivate, parseDeployUrl: parseDeployUrl, q: q, esc: esc };
 })(typeof globalThis !== "undefined" ? globalThis : this);
